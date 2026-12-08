@@ -1,0 +1,66 @@
+版本号：1.0.0
+维护者：sixone-CE
+更新时间：2026-12-08
+
+// ==================================================
+// 通用词条区：不区分大小写，自动处理复数与连字
+// ==================================================
+通用词条
+
+// 主要角色
+Edogawa Conan = 江户川柯南
+Kudou Shinichi = 工藤新一
+Mori Ran = 毛利兰
+Mori Kogoro = 毛利小五郎
+Haibara Ai = 灰原哀
+Suzuki Sonoko = 铃木园子
+Hattori Heiji = 服部平次
+Toyama Kazuha = 远山和叶
+Kuroba Kaito = 黑羽快斗
+Kaitou Kid = 怪盗基德
+Agasa Hiroshi = 阿笠博士
+Yoshida Ayumi = 吉田步美
+Tsuburaya Mitsuhiko = 圆谷光彦
+Kojima Genta = 小岛元太
+Akai Shuichi = 赤井秀一
+Amuro Toru = 安室透
+Furuya Rei = 降谷零
+Miyano Shiho = 宫野志保
+Miyano Akemi = 宫野明美
+Yamagishi Miwako = 宫本由美
+Takagi Wataru = 高木涉
+Satou Miwako = 佐藤美和子
+Chiba Kazunobu = 千叶和伸
+Shiratori Ninzaburou = 白鸟任三郎
+
+// 黑衣组织成员 & 代号
+Gin = 琴酒
+Vodka = 伏特加
+Vermouth = 贝尔摩得
+Bourbon = 波本
+Kir = 基尔
+Rye = 黑麦
+Rum = 朗姆
+Chianti = 基安蒂
+Korn = 科恩
+Calvados = 卡尔瓦多斯
+Pisco = 皮斯科
+Tequila = 龙舌兰
+Matsuda Jinpei = 松田阵平
+Kuro no Soshiki = 黑衣组织
+
+// 专有名词、道具、设定
+Detective Boys = 少年侦探团
+APTX4869 = APTX4869
+Bowtie Voice Changer = 领结变声器
+Power-Enhancing Kick Shoes = 脚力增强鞋
+Detective Badge = 侦探徽章
+Soccer Ball Belt = 足球腰带
+Glasses with Tracking Function = 追踪眼镜
+Sleep Watch = 麻醉手表
+Case Closed =  Case Closed
+Detective Conan = 名侦探柯南
+Black Organization = 黑衣组织
+FBI = FBI
+CIA = CIA
+NPA = 日本公安
