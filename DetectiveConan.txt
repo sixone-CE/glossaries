@@ -9,29 +9,74 @@
 
 // 主要角色
 Edogawa Conan = 江户川柯南
+Conan = 柯南
 Kudou Shinichi = 工藤新一
+Shinichi = 新一
+Kudou = 工藤
 Mori Ran = 毛利兰
+Ran = 兰
 Mori Kogoro = 毛利小五郎
+Kogoro = 小五郎
+Mori = 毛利
 Haibara Ai = 灰原哀
+Ai = 哀
+Haibara = 灰原
 Suzuki Sonoko = 铃木园子
+Sonoko = 园子
+Suzuki = 铃木
 Hattori Heiji = 服部平次
+Heiji = 平次
+Hattori = 服部
 Toyama Kazuha = 远山和叶
+Kazuha = 和叶
+Toyama = 远山
 Kuroba Kaito = 黑羽快斗
+Kaito = 快斗
+Kuroba = 黑羽
 Kaitou Kid = 怪盗基德
+Kid = 基德
 Agasa Hiroshi = 阿笠博士
+Hiroshi = 广志
+Agasa = 阿笠
 Yoshida Ayumi = 吉田步美
+Ayumi = 步美
+Yoshida = 吉田
 Tsuburaya Mitsuhiko = 圆谷光彦
+Mitsuhiko = 光彦
+Tsuburaya = 圆谷
 Kojima Genta = 小岛元太
+Genta = 元太
+Kojima = 小岛
 Akai Shuichi = 赤井秀一
+Shuichi = 秀一
+Akai = 赤井
 Amuro Toru = 安室透
+Toru = 透
 Furuya Rei = 降谷零
+Rei = 零
+Furuya = 降谷
 Miyano Shiho = 宫野志保
+Shiho = 志保
+Miyano = 宫野
 Miyano Akemi = 宫野明美
-Yamagishi Miwako = 宫本由美
+Akemi = 明美
+
+// 警方角色
 Takagi Wataru = 高木涉
+Wataru = 涉
+Takagi = 高木
 Satou Miwako = 佐藤美和子
+Miwako = 美和子
+Satou = 佐藤
 Chiba Kazunobu = 千叶和伸
+Kazunobu = 和伸
+Chiba = 千叶
 Shiratori Ninzaburou = 白鸟任三郎
+Ninzaburou = 任三郎
+Shiratori = 白鸟
+Yamagishi Miwako = 宫本由美
+Miwako = 由美
+Yamagishi = 宫本
 
 // 黑衣组织成员 & 代号
 Gin = 琴酒
@@ -47,6 +92,8 @@ Calvados = 卡尔瓦多斯
 Pisco = 皮斯科
 Tequila = 龙舌兰
 Matsuda Jinpei = 松田阵平
+Jinpei = 阵平
+Matsuda = 松田
 Kuro no Soshiki = 黑衣组织
 
 // 专有名词、道具、设定
@@ -58,7 +105,7 @@ Detective Badge = 侦探徽章
 Soccer Ball Belt = 足球腰带
 Glasses with Tracking Function = 追踪眼镜
 Sleep Watch = 麻醉手表
-Case Closed =  Case Closed
+Case Closed = Case Closed
 Detective Conan = 名侦探柯南
 Black Organization = 黑衣组织
 FBI = FBI
