@@ -81,7 +81,7 @@ Yamagishi = 宫本
 // 黑衣组织成员 & 代号
 Gin = 琴酒
 Vodka = 伏特加
-Vermouth = 贝尔摩得
+Vermouth = 贝尔摩德
 Bourbon = 波本
 Kir = 基尔
 Rye = 黑麦
